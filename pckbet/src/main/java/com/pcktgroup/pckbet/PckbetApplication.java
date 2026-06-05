@@ -1,4 +1,4 @@
-package com.pcktbetgroup.pckbet;
+package com.pcktgroup.pckbet;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

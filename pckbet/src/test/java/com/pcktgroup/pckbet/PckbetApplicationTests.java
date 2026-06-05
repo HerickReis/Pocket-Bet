@@ -1,4 +1,4 @@
-package com.pcktbetgroup.pckbet;
+package com.pcktgroup.pckbet;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
