@@ -9,7 +9,7 @@ import java.time.LocalDate;
 @Data
 @Entity
 @Table(name = "TBL_PLAYER")
-public class PlayerModel {
+public class Player {
 
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "player_seq")
@@ -33,6 +33,9 @@ public class PlayerModel {
 
     @Column(name = "dt_nascimento", nullable = false)
     private LocalDate dt_nascimento;
+
+    @OneToOne(mappedBy = "id_player") // Apenas indica ao Hibernate o atributo com a FK, não cria coluna.
+    private Carteira carteira;
 
     @Column(name = "dt_criacao_conta", nullable = false)
     @UpdateTimestamp

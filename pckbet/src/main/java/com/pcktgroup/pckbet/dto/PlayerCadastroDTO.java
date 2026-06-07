@@ -27,6 +27,9 @@ public record PlayerCadastroDTO(
      String telefone,
 
      @Past(message = "Idade inválida")
-     LocalDate dt_nascimento) {
+     LocalDate dt_nascimento,
+
+     @NotBlank(message = "O status não deve ser vazio.")
+     Character ativo){
 
 }
