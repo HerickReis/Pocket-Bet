@@ -21,7 +21,7 @@ public class Jogo {
     @Column(name = "tp_jogo", nullable = false, length = 20)
     private String tp_jogo;
 
-    @Column(name = "vl_trp", nullable = false, length = 5, precision = 2)
+    @Column(name = "vl_rtp", nullable = false, length = 5, precision = 2)
     private String vl_rtp;
 
     @Column(name = "vl_aposta_min", nullable = false, length = 15, precision = 2)
